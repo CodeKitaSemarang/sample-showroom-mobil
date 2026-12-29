@@ -3,27 +3,23 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
+<meta name="color-scheme" content="dark" />
 <link rel="icon" href="data:," />
 <title>Aruna Motor — Showroom Mobil Bekas Semarang</title>
 <meta name="description" content="Katalog mobil bekas pilihan di Semarang, dari city car hemat sampai mobil premium. Kilometer tercatat, bisa cash, kredit, dan tukar tambah." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <style>
   :root{
-    --bg:#f4f5f0; --surface:#ffffff; --surface2:#eceee4; --ink:#191c14; --muted:#5c6252;
-    --line:#dde0d0; --accent:#5c7a12; --accent-ink:#ffffff; --lime:#b7d94a;
-    --dark:#141612; --dark2:#1d2019; --on-dark:#f2f3ec; --on-dark-muted:#b9bfa9;
-    --chip:#eceee4; --shadow:0 18px 40px rgba(25,28,20,.14);
+    color-scheme:dark;
+    --bg:#0b0b0c; --surface:#141416; --surface2:#1c1c1f; --ink:#f3efe4; --muted:#a8a294;
+    --line:#2a2925; --accent:#c9a227; --accent-ink:#171204;
+    --gold:#d4af37; --gold-soft:#e8c766; --gold-deep:#a87f14;
+    --gold-grad:linear-gradient(135deg,#f0d98c 0%,#d4af37 45%,#a87f14 100%);
+    --dark:#080809; --dark2:#101012; --on-dark:#f3efe4; --on-dark-muted:#a8a294;
+    --chip:#1c1c1f; --shadow:0 18px 44px rgba(0,0,0,.55);
     --radius:18px;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#101208; --surface:#1a1d15; --surface2:#22261b; --ink:#f0f2e8; --muted:#a9b096;
-      --line:#2e3324; --accent:#b7d94a; --accent-ink:#191c14; --chip:#22261b;
-      --shadow:0 18px 40px rgba(0,0,0,.45);
-    }
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -39,8 +35,9 @@
   button,select,input{font:inherit;color:inherit}
   button{cursor:pointer}
   .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
-  h1,h2,h3{line-height:1.12;letter-spacing:-.02em;margin:0}
-  h2{font-size:clamp(1.7rem,4vw,2.5rem);font-weight:800}
+  h1,h2{font-family:"Marcellus",serif;font-weight:400;line-height:1.14;letter-spacing:.01em;margin:0}
+  h3{line-height:1.12;letter-spacing:-.02em;margin:0}
+  h2{font-size:clamp(1.9rem,4.4vw,2.8rem)}
   .lead{color:var(--muted);max-width:62ch;margin:.7rem 0 0}
   section{padding:clamp(3rem,7vw,5rem) 0}
 
@@ -52,10 +49,10 @@
   .nav-in{display:flex;align-items:center;gap:1.2rem;min-height:64px}
   .brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:800;font-size:1.15rem;letter-spacing:-.01em}
   .brand .mark{
-    width:36px;height:36px;border-radius:10px;background:var(--dark);color:var(--lime);
-    display:grid;place-items:center;font-size:1.15rem;font-weight:800;flex:none;
+    width:36px;height:36px;border-radius:10px;background:var(--gold-grad);color:#171204;
+    display:grid;place-items:center;font-family:"Marcellus",serif;font-size:1.25rem;flex:none;
   }
-  .brand small{display:block;font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .brand small{display:block;font-size:.66rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
   .nav-links{margin-left:auto;display:flex;gap:1.4rem;align-items:center}
   .nav-links a{text-decoration:none;font-weight:600;font-size:.95rem;color:var(--muted);padding:.5rem 0}
   .nav-links a:hover{color:var(--ink)}
@@ -65,13 +62,13 @@
     font-weight:700;font-size:.95rem;text-decoration:none;transition:transform .15s ease,background .15s ease;
   }
   .btn:active{transform:scale(.98)}
-  .btn-lime{background:var(--lime);color:#191c14}
-  .btn-lime:hover{background:#c6e663}
-  .btn-ghost{background:transparent;border-color:rgba(255,255,255,.45);color:#fff}
-  .btn-ghost:hover{border-color:#fff}
-  .btn-dark{background:var(--dark);color:var(--on-dark)}
+  .btn-gold{background:var(--gold-grad);color:#171204;box-shadow:0 8px 24px rgba(201,162,39,.25)}
+  .btn-gold:hover{filter:brightness(1.08)}
+  .btn-ghost{background:transparent;border-color:rgba(212,175,55,.6);color:var(--gold-soft)}
+  .btn-ghost:hover{border-color:var(--gold)}
+  .btn-dark{background:var(--gold-grad);color:#171204}
   .btn-outline{background:transparent;border-color:var(--line);color:var(--ink)}
-  .btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+  .btn-outline:hover{border-color:var(--gold);color:var(--gold-soft)}
   .nav .btn{min-height:40px;padding:.5rem 1.05rem}
   .brand,.brand small,.nav .btn{white-space:nowrap}
   @media (max-width:760px){
@@ -85,25 +82,25 @@
   /* ---------- Hero ---------- */
   .hero{position:relative;background:var(--dark);color:var(--on-dark);overflow:hidden}
   .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 62%}
-  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(92deg,rgba(16,18,12,.92) 0%,rgba(16,18,12,.72) 46%,rgba(16,18,12,.18) 78%,rgba(16,18,12,.05) 100%)}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(92deg,rgba(5,5,6,.92) 0%,rgba(5,5,6,.72) 46%,rgba(5,5,6,.18) 78%,rgba(5,5,6,.05) 100%)}
   .hero-in{position:relative;z-index:1;padding:clamp(3.2rem,9vw,6.5rem) 0 clamp(2.6rem,6vw,4.5rem)}
   .hero .tag{
-    display:inline-flex;align-items:center;gap:.45rem;border:1px solid rgba(183,217,74,.55);color:var(--lime);
+    display:inline-flex;align-items:center;gap:.45rem;border:1px solid rgba(212,175,55,.55);color:var(--gold);
     border-radius:999px;padding:.32rem .85rem;font-size:.8rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;
   }
-  .hero h1{font-size:clamp(2.3rem,6.4vw,4.3rem);font-weight:800;max-width:13ch;margin-top:1.1rem}
-  .hero h1 em{font-style:normal;color:var(--lime)}
+  .hero h1{font-size:clamp(2.6rem,7vw,4.8rem);max-width:14ch;margin-top:1.1rem}
+  .hero h1 em{font-style:normal;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
   .hero p{color:var(--on-dark-muted);max-width:52ch;font-size:1.06rem;margin:1.1rem 0 0}
   .hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
-  .hero-stats{display:flex;flex-wrap:wrap;gap:2.2rem;margin-top:2.8rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.16)}
-  .hero-stats b{display:block;font-size:1.45rem;font-weight:800}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:2.2rem;margin-top:2.8rem;padding-top:1.6rem;border-top:1px solid rgba(212,175,55,.35)}
+  .hero-stats b{display:block;font-size:1.45rem;font-weight:800;color:var(--gold-soft)}
   .hero-stats span{color:var(--on-dark-muted);font-size:.86rem}
 
   /* ---------- Trust strip ---------- */
-  .strip{background:var(--dark2);color:var(--on-dark)}
+  .strip{background:var(--dark2);color:var(--on-dark);border-block:1px solid rgba(212,175,55,.28)}
   .strip-in{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;padding:1.7rem 0}
   .strip .item{display:flex;gap:.85rem;align-items:flex-start}
-  .strip svg{flex:none;margin-top:.15rem;color:var(--lime)}
+  .strip svg{flex:none;margin-top:.15rem;color:var(--gold)}
   .strip b{display:block;font-size:.98rem}
   .strip span{color:var(--on-dark-muted);font-size:.87rem}
   @media (max-width:900px){ .strip-in{grid-template-columns:1fr 1fr} }
@@ -120,7 +117,7 @@
     min-height:38px;padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);
     background:var(--chip);font-weight:600;font-size:.9rem;
   }
-  .chip[aria-pressed="true"]{background:var(--dark);color:var(--lime);border-color:var(--dark)}
+  .chip[aria-pressed="true"]{background:var(--gold-grad);color:#171204;border-color:transparent}
   .filter-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.85rem}
   .filter-row label{flex:1 1 160px;display:flex;flex-direction:column;gap:.3rem;font-size:.78rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
   .filter-row select,.filter-row input{
@@ -138,15 +135,15 @@
     background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
     overflow:hidden;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease;
   }
-  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(212,175,55,.55)}
   .card .photo{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--surface2)}
   .card .photo img{width:100%;height:100%;object-fit:cover}
   .badge{
-    position:absolute;top:.8rem;left:.8rem;background:var(--lime);color:#191c14;
+    position:absolute;top:.8rem;left:.8rem;background:var(--gold-grad);color:#171204;
     font-size:.74rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;
     padding:.3rem .7rem;border-radius:999px;
   }
-  .badge.dark{background:rgba(20,22,18,.85);color:var(--lime)}
+  .badge.dark{background:rgba(8,8,9,.85);color:var(--gold)}
   .card .body{padding:1.15rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
   .card .cat{font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
   .card h3{font-size:1.22rem;font-weight:800}
@@ -155,7 +152,7 @@
   .specs svg{flex:none;color:var(--accent)}
   .specs b{color:var(--ink);font-weight:600}
   .price-row{margin-top:auto;padding-top:.9rem;border-top:1px dashed var(--line);display:flex;align-items:flex-end;justify-content:space-between;gap:.8rem;flex-wrap:wrap}
-  .price{font-size:1.32rem;font-weight:800;letter-spacing:-.01em}
+  .price{font-size:1.32rem;font-weight:800;letter-spacing:-.01em;color:var(--gold-soft)}
   .price small{display:block;font-size:.76rem;font-weight:600;color:var(--muted);letter-spacing:.03em}
   .card .actions{display:flex;gap:.55rem;margin-top:.9rem}
   .card .actions .btn{flex:1;min-height:44px;padding:.6rem .5rem;font-size:.9rem}
@@ -170,8 +167,8 @@
   @media (max-width:860px){ .steps{grid-template-columns:1fr} }
   .step{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem}
   .step .num{
-    width:44px;height:44px;border-radius:50%;background:var(--dark);color:var(--lime);
-    display:grid;place-items:center;font-weight:800;font-size:1.1rem;margin-bottom:1rem;
+    width:44px;height:44px;border-radius:50%;background:var(--gold-grad);color:#171204;
+    display:grid;place-items:center;font-family:"Marcellus",serif;font-size:1.25rem;margin-bottom:1rem;
   }
   .step h3{font-size:1.12rem;margin-bottom:.45rem}
   .step p{margin:0;color:var(--muted);font-size:.95rem}
@@ -193,11 +190,11 @@
   .range-row input[type=range]{flex:1;accent-color:var(--accent);min-height:36px}
   .range-val{font-weight:800;font-size:1rem;min-width:7.5ch;text-align:right;text-transform:none;letter-spacing:0;color:var(--ink)}
   .tenor{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem}
-  .sim-out{background:var(--dark);color:var(--on-dark);border-radius:var(--radius);padding:1.8rem;display:flex;flex-direction:column}
+  .sim-out{background:linear-gradient(160deg,#17171a,#0b0b0c);color:var(--on-dark);border:1px solid rgba(212,175,55,.4);border-radius:var(--radius);padding:1.8rem;display:flex;flex-direction:column}
   .sim-out .label{color:var(--on-dark-muted);font-size:.85rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
-  .sim-out .big{font-size:clamp(2rem,5vw,2.7rem);font-weight:800;color:var(--lime);letter-spacing:-.02em;margin:.2rem 0 .1rem}
+  .sim-out .big{font-size:clamp(2rem,5vw,2.7rem);font-weight:800;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:-.02em;margin:.2rem 0 .1rem}
   .sim-out .per{color:var(--on-dark-muted);font-size:.92rem}
-  .sim-rows{margin:1.4rem 0;padding:1.1rem 0;border-block:1px solid rgba(255,255,255,.15);display:grid;gap:.55rem;font-size:.95rem}
+  .sim-rows{margin:1.4rem 0;padding:1.1rem 0;border-block:1px solid rgba(212,175,55,.3);display:grid;gap:.55rem;font-size:.95rem}
   .sim-rows div{display:flex;justify-content:space-between;gap:1rem}
   .sim-rows span{color:var(--on-dark-muted)}
   .sim-out .btn{margin-top:auto}
@@ -212,11 +209,11 @@
   .loc-card li{display:flex;gap:.7rem;align-items:flex-start;color:var(--muted);font-size:.97rem}
   .loc-card svg{flex:none;color:var(--accent);margin-top:.2rem}
   .loc-card b{color:var(--ink)}
-  footer{background:var(--dark);color:var(--on-dark-muted);padding:2.6rem 0 calc(2.2rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  footer{background:var(--dark);color:var(--on-dark-muted);border-top:1px solid rgba(212,175,55,.28);padding:2.6rem 0 calc(2.2rem + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
   footer .foot-in{display:flex;flex-wrap:wrap;gap:1.2rem 2.5rem;align-items:flex-start;justify-content:space-between}
   footer .brand{color:var(--on-dark)}
   footer p{margin:.5rem 0 0;font-size:.88rem;max-width:46ch}
-  footer .sample{font-size:.8rem;border:1px dashed rgba(183,217,74,.5);color:var(--lime);border-radius:12px;padding:.7rem 1rem;max-width:38ch}
+  footer .sample{font-size:.8rem;border:1px dashed rgba(212,175,55,.5);color:var(--gold);border-radius:12px;padding:.7rem 1rem;max-width:38ch}
 
   /* ---------- Floating WA ---------- */
   .wa-float{
@@ -229,7 +226,7 @@
 
   /* ---------- Detail modal ---------- */
   .modal-back{
-    position:fixed;inset:0;z-index:60;background:rgba(12,14,9,.66);backdrop-filter:blur(4px);
+    position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.72);backdrop-filter:blur(4px);
     display:none;align-items:flex-end;justify-content:center;
   }
   .modal-back.open{display:flex}
@@ -243,12 +240,12 @@
   .modal .m-photo img{width:100%;height:100%;object-fit:cover}
   .m-close{
     position:absolute;top:.9rem;right:.9rem;width:42px;height:42px;border-radius:50%;border:0;
-    background:rgba(20,22,18,.82);color:#fff;font-size:1.15rem;display:grid;place-items:center;
+    background:rgba(8,8,9,.82);color:#fff;font-size:1.15rem;display:grid;place-items:center;
   }
   .m-body{padding:1.6rem clamp(1.2rem,4vw,2.2rem) 2rem}
   .m-head{display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;justify-content:space-between}
   .m-head h3{font-size:clamp(1.45rem,4vw,2rem);font-weight:800}
-  .m-price{font-size:1.55rem;font-weight:800;color:var(--accent);white-space:nowrap}
+  .m-price{font-size:1.55rem;font-weight:800;color:var(--gold-soft);white-space:nowrap}
   .m-price small{display:block;font-size:.78rem;color:var(--muted);font-weight:600;text-align:right}
   .m-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.5rem}
   @media (max-width:640px){ .m-grid{grid-template-columns:1fr 1fr} }
@@ -278,7 +275,7 @@
       <a href="#cara-beli">Cara Beli</a>
       <a href="#simulasi">Simulasi Kredit</a>
       <a href="#lokasi">Lokasi</a>
-      <a class="btn btn-lime" href="https://wa.me/6281234567890?text=Halo%20Aruna%20Motor%2C%20saya%20mau%20tanya%20stok%20mobil." target="_blank" rel="noopener">Chat WhatsApp</a>
+      <a class="btn btn-gold" href="https://wa.me/6281234567890?text=Halo%20Aruna%20Motor%2C%20saya%20mau%20tanya%20stok%20mobil." target="_blank" rel="noopener">Chat WhatsApp</a>
     </nav>
   </div>
 </header>
@@ -292,7 +289,7 @@
       <h1>Dari city car hemat sampai <em>mobil impian</em>, semua ada di sini.</h1>
       <p>Setiap unit kami periksa mesin, kaki-kaki, dan surat-suratnya sebelum dipajang. Kilometer tercatat apa adanya, harga tertera jelas — tinggal pilih, test drive, lalu bawa pulang.</p>
       <div class="hero-cta">
-        <a class="btn btn-lime" href="#katalog">Lihat Katalog Mobil</a>
+        <a class="btn btn-gold" href="#katalog">Lihat Katalog Mobil</a>
         <a class="btn btn-ghost" href="#simulasi">Hitung Simulasi Kredit</a>
       </div>
       <div class="hero-stats">
@@ -457,7 +454,7 @@
             <div><span>Uang muka</span><b id="simDpAmt">–</b></div>
             <div><span>Pokok kredit</span><b id="simLoan">–</b></div>
           </div>
-          <a class="btn btn-lime" id="simWa" href="#" target="_blank" rel="noopener">Ajukan Kredit via WhatsApp</a>
+          <a class="btn btn-gold" id="simWa" href="#" target="_blank" rel="noopener">Ajukan Kredit via WhatsApp</a>
           <p class="sim-note">Simulasi memakai bunga flat sebagai perkiraan. Syarat: KTP, KK, NPWP, dan bukti penghasilan.</p>
         </div>
       </div>
@@ -743,7 +740,7 @@ function openDetail(id){
       "</ul></div>" +
       '<div class="m-sec"><h4>Catatan kondisi</h4><p class="m-note">' + c.note + "</p></div>" +
       '<div class="m-actions">' +
-        '<a class="btn btn-lime" target="_blank" rel="noopener" href="' +
+        '<a class="btn btn-gold" target="_blank" rel="noopener" href="' +
           waLink("Halo Aruna Motor, saya mau jadwalkan test drive " + c.name + " " + c.year + " (" + rp(c.price) + ", " + kmFmt(c.km) + "). Kapan bisa?") +
         '">Jadwalkan Test Drive</a>' +
         '<button type="button" class="btn btn-outline" id="mCredit">Hitung Kredit Mobil Ini</button>' +
